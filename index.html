@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Cobrinha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🐍 Jogo da Cobrinha</h1>
+            <div class="score-container">
+                <span>Pontuação: <span id="score">0</span></span>
+                <span>Recorde: <span id="high-score">0</span></span>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="game-over" id="gameOver">
+                <h2>Game Over!</h2>
+                <p>Sua pontuação: <span id="finalScore">0</span></p>
+                <button id="restartBtn">Jogar Novamente</button>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="control-buttons">
+                <button class="control-btn" data-direction="up">↑</button>
+                <div class="middle-row">
+                    <button class="control-btn" data-direction="left">←</button>
+                    <button class="control-btn" data-direction="down">↓</button>
+                    <button class="control-btn" data-direction="right">→</button>
+                </div>
+            </div>
+            <div class="game-buttons">
+                <button id="startBtn">Iniciar</button>
+                <button id="pauseBtn">Pausar</button>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <p><strong>Instruções:</strong></p>
+            <p>• Use as setas do teclado ou os botões na tela para controlar a cobrinha</p>
+            <p>• Colete as frutas 🍎🍌🍇 para crescer e ganhar pontos</p>
+            <p>• Evite colidir com as paredes ou com o próprio corpo</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
